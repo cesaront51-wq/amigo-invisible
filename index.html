@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Amigo Invisible — Navidad EGB &amp; Galaxia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --font-display: 'Fredoka', 'Trebuchet MS', 'Comic Sans MS', cursive, sans-serif;
+      --font-body: 'Nunito', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+      --bg: #f5efe4;
+      --bg-dot: rgba(200, 30, 30, 0.11);
+      --bg-dot-alt: rgba(2, 132, 199, 0.1);
+      --card: #fffdf9;
+      --surface: #fbf7ef;
+      --text: #1a2421;
+      --muted: #52665f;
+      --primary: #c81e1e;
+      --primary-hover: #9f1212;
+      --secondary-accent: #15803d;
+      --ice-accent: #0284c7;
+      --accent-gold: #b45309;
+      --badge-bg: linear-gradient(90deg, rgba(2, 132, 199, 0.13), rgba(200, 30, 30, 0.12), rgba(21, 128, 61, 0.14));
+      --badge-text: #0f172a;
+      --badge-border: rgba(2, 132, 199, 0.42);
+      --whatsapp: #16a34a;
+      --whatsapp-hover: #15803d;
+      --danger: #dc2626;
+      --danger-hover-bg: #fef2f2;
+      --border: #e3d6c0;
+      --input-bg: #ffffff;
+      --btn-sec-bg: #f3eadc;
+      --btn-sec-hover: #e7dac5;
+      --sent-bg: #f0fdf4;
+      --sent-border: #4ade80;
+      --note-bg: #fefce8;
+      --note-text: #854d0e;
+      --note-border: #facc15;
+      --admin-bg: #fff7ed;
+      --admin-border: #ea580c;
+      --err-bg: #fef2f2;
+      --err-text: #991b1b;
+      --err-border: #fca5a5;
+      --warn-bg: #fffbeb;
+      --warn-text: #92400e;
+      --warn-border: #fcd34d;
+      --wire: #334155;
+      --snow-color: rgba(2, 132, 199, 0.34);
+      --shadow: 0 14px 38px rgba(15, 23, 42, 0.1), 0 4px 14px rgba(200, 30, 30, 0.08);
+      --radius: 18px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #060e16;
+        --bg-dot: rgba(56, 189, 248, 0.09);
+        --bg-dot-alt: rgba(251, 191, 36, 0.08);
+        --card: #0d1924;
+        --surface: #132333;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --primary: #ef4444;
+        --primary-hover: #f87171;
+        --secondary-accent: #4ade80;
+        --ice-accent: #38bdf8;
+        --accent-gold: #fbbf24;
+        --badge-bg: linear-gradient(90deg, rgba(56, 189, 248, 0.2), rgba(239, 68, 68, 0.22), rgba(74, 222, 128, 0.2));
+        --badge-text: #e0f2fe;
+        --badge-border: rgba(56, 189, 248, 0.45);
+        --whatsapp: #22c55e;
+        --whatsapp-hover: #16a34a;
+        --danger: #f87171;
+        --danger-hover-bg: rgba(220, 38, 38, 0.2);
+        --border: #1e354d;
+        --input-bg: #08111a;
+        --btn-sec-bg: #172b3f;
+        --btn-sec-hover: #1f3954;
+        --sent-bg: rgba(34, 197, 94, 0.15);
+        --sent-border: rgba(74, 222, 128, 0.45);
+        --note-bg: rgba(250, 204, 21, 0.13);
+        --note-text: #fef08a;
+        --note-border: rgba(250, 204, 21, 0.35);
+        --admin-bg: rgba(251, 146, 60, 0.13);
+        --admin-border: rgba(251, 191, 36, 0.5);
+        --err-bg: rgba(220, 38, 38, 0.18);
+        --err-text: #fca5a5;
+        --err-border: rgba(248, 113, 113, 0.36);
+        --warn-bg: rgba(217, 119, 6, 0.18);
+        --warn-text: #fcd34d;
+        --warn-border: rgba(251, 191, 36, 0.35);
+        --wire: #475569;
+        --snow-color: rgba(224, 242, 254, 0.75);
+        --shadow: 0 18px 46px rgba(0, 0, 0, 0.68);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #060e16;
+      --bg-dot: rgba(56, 189, 248, 0.09);
+      --bg-dot-alt: rgba(251, 191, 36, 0.08);
+      --card: #0d1924;
+      --surface: #132333;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #ef4444;
+      --primary-hover: #f87171;
+      --secondary-accent: #4ade80;
+      --ice-accent: #38bdf8;
+      --accent-gold: #fbbf24;
+      --badge-bg: linear-gradient(90deg, rgba(56, 189, 248, 0.2), rgba(239, 68, 68, 0.22), rgba(74, 222, 128, 0.2));
+      --badge-text: #e0f2fe;
+      --badge-border: rgba(56, 189, 248, 0.45);
+      --whatsapp: #22c55e;
+      --whatsapp-hover: #16a34a;
+      --danger: #f87171;
+      --danger-hover-bg: rgba(220, 38, 38, 0.2);
+      --border: #1e354d;
+      --input-bg: #08111a;
+      --btn-sec-bg: #172b3f;
+      --btn-sec-hover: #1f3954;
+      --sent-bg: rgba(34, 197, 94, 0.15);
+      --sent-border: rgba(74, 222, 128, 0.45);
+      --note-bg: rgba(250, 204, 21, 0.13);
+      --note-text: #fef08a;
+      --note-border: rgba(250, 204, 21, 0.35);
+      --admin-bg: rgba(251, 146, 60, 0.13);
+      --admin-border: rgba(251, 191, 36, 0.5);
+      --err-bg: rgba(220, 38, 38, 0.18);
+      --err-text: #fca5a5;
+      --err-border: rgba(248, 113, 113, 0.36);
+      --warn-bg: rgba(217, 119, 6, 0.18);
+      --warn-text: #fcd34d;
+      --warn-border: rgba(251, 191, 36, 0.35);
+      --wire: #475569;
+      --snow-color: rgba(224, 242, 254, 0.75);
+      --shadow: 0 18px 46px rgba(0, 0, 0, 0.68);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(var(--bg-dot) 1.6px, transparent 1.6px),
+        radial-gradient(var(--bg-dot-alt) 1.4px, transparent 1.4px);
+      background-position: 0 0, 14px 14px;
+      background-size: 28px 28px;
+      color: var(--text);
+      line-height: 1.52;
+      padding: 28px 16px 44px;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    #snow-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .snowflake {
+      position: absolute;
+      top: -24px;
+      color: var(--snow-color);
+      user-select: none;
+      will-change: transform;
+      animation: snowfall linear infinite;
+    }
+
+    @keyframes snowfall {
+      0% { transform: translate3d(0, -10px, 0) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.92; }
+      90% { opacity: 0.85; }
+      100% { transform: translate3d(var(--drift, 30px), 105vh, 0) rotate(360deg); opacity: 0; }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 660px;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 50px 28px 30px;
+      border: 2px solid var(--border);
+      overflow: hidden;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .candy-strip {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 7px;
+      background: repeating-linear-gradient(
+        -45deg,
+        #dc2626 0px, #dc2626 10px,
+        #fefce8 10px, #fefce8 20px,
+        #16a34a 20px, #16a34a 30px,
+        #0284c7 30px, #0284c7 40px
+      );
+      opacity: 0.92;
+    }
+
+    .lights-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 38px;
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      padding: 0 8px;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .lights-bar::before {
+      content: "";
+      position: absolute;
+      top: -10px;
+      left: -10px;
+      right: -10px;
+      height: 20px;
+      border-bottom: 2px solid var(--wire);
+      border-radius: 50%;
+    }
+
+    .bulb {
+      position: relative;
+      margin-top: 9px;
+      width: 11px;
+      height: 16px;
+      border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+      animation: twinkle 2.3s ease-in-out infinite;
+    }
+
+    .bulb::before {
+      content: "";
+      position: absolute;
+      top: -4px;
+      left: 2.5px;
+      width: 6px;
+      height: 4px;
+      background: var(--wire);
+      border-radius: 2px 2px 0 0;
+    }
+
+    .bulb.red   { background: #ef4444; box-shadow: 0 0 11px #ef4444; animation-delay: 0s; }
+    .bulb.gold  { background: #fbbf24; box-shadow: 0 0 11px #fbbf24; animation-delay: 0.45s; }
+    .bulb.green { background: #22c55e; box-shadow: 0 0 11px #22c55e; animation-delay: 0.9s; }
+    .bulb.cyan  { background: #38bdf8; box-shadow: 0 0 11px #38bdf8; animation-delay: 1.35s; }
+    .bulb.pink  { background: #f472b6; box-shadow: 0 0 11px #f472b6; animation-delay: 1.8s; }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; filter: brightness(1.18); }
+      50% { opacity: 0.4; filter: brightness(0.75); }
+    }
+
+    .theme-toggle {
+      position: absolute;
+      top: 40px;
+      right: 16px;
+      background: var(--btn-sec-bg);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      cursor: pointer;
+      z-index: 3;
+    }
+    .theme-toggle:hover { background: var(--btn-sec-hover); transform: rotate(10deg); }
+
+    .media-showcase {
+      margin: 0 auto 22px;
+    }
+
+    .family-photo-wrap {
+      position: relative;
+      margin: 0 auto;
+      padding: 7px;
+      border-radius: 16px;
+      background: linear-gradient(125deg, #c81e1e, #f59e0b, #15803d, #0284c7, #c81e1e);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    }
+
+    .family-photo-inner {
+      position: relative;
+      border-radius: 11px;
+      overflow: hidden;
+      background: #091018;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 180px;
+      max-height: 520px;
+    }
+
+    .family-photo-inner img {
+      width: 100%;
+      max-height: 520px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .photo-fallback-msg {
+      padding: 28px 18px;
+      text-align: center;
+      color: #e2e8f0;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    .photo-caption-badge {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(10, 17, 24, 0.82);
+      backdrop-filter: blur(5px);
+      color: #fef08a;
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 4px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .holly-corner {
+      position: absolute;
+      width: 36px;
+      height: 36px;
+      z-index: 2;
+      pointer-events: none;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+    }
+    .holly-tl { top: -8px; left: -8px; }
+    .holly-br { bottom: -8px; right: -8px; transform: rotate(180deg); }
+
+    .geek-strip {
+      margin-top: 12px;
+      background: var(--surface);
+      border: 1.5px dashed var(--ice-accent);
+      border-radius: 14px;
+      padding: 10px 12px;
+    }
+
+    .geek-strip-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ice-accent);
+    }
+
+    .geek-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .geek-tab {
+      padding: 5px 10px;
+      font-size: 0.78rem;
+      font-family: var(--font-display);
+      border-radius: 999px;
+      background: var(--btn-sec-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .geek-tab.active {
+      background: linear-gradient(135deg, #0284c7, #c81e1e);
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .geek-banner-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 8px 10px;
+    }
+
+    .geek-art-svg {
+      width: 96px;
+      height: 64px;
+      flex: 0 0 auto;
+      border-radius: 8px;
+      background: #060d14;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+    }
+
+    .geek-banner-text strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+    .geek-banner-text span {
+      font-size: 0.81rem;
+      color: var(--muted);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      text-align: center;
+      letter-spacing: 0.01em;
+      background: linear-gradient(120deg, var(--primary) 0%, var(--ice-accent) 50%, var(--secondary-accent) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 24px 0 12px;
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, rgba(2, 132, 199, 0.08), rgba(200, 30, 30, 0.07), transparent);
+      border-left: 4px solid var(--ice-accent);
+      border-bottom: none;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.94rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .festive-divider {
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      letter-spacing: 5px;
+      margin: 18px 0 6px;
+      background: linear-gradient(90deg, #ef4444, #38bdf8, #fbbf24, #4ade80, #f472b6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      user-select: none;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: var(--font-display);
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1.5px solid var(--badge-border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .center { text-align: center; }
+
+    label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+
+    input[type="text"], select, textarea {
+      width: 100%;
+      padding: 10px 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      font-size: 0.95rem;
+      font-family: var(--font-body);
+      font-weight: 600;
+      background: var(--input-bg);
+      color: var(--text);
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.78; font-weight: 500; }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--ice-accent);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.18);
+    }
+
+    .row { display: flex; gap: 8px; margin-bottom: 12px; }
+    .row > * { flex: 1; }
+    .row > button { flex: 0 0 auto; }
+
+    .field { margin-bottom: 14px; }
+
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 11px;
+      padding: 10px 16px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      font-family: var(--font-display);
+      letter-spacing: 0.01em;
+      transition: background-color 0.15s, transform 0.08s, border-color 0.15s, box-shadow 0.15s;
+    }
+
+    button:active { transform: scale(0.97); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary) 0%, #991b1b 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(200, 30, 30, 0.25);
+    }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-full { width: 100%; padding: 13px; font-size: 1.03rem; margin-top: 12px; }
+
+    .btn-secondary {
+      background: var(--btn-sec-bg);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+    .btn-secondary:hover { background: var(--btn-sec-hover); }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+      color: #ffffff;
+    }
+    .btn-whatsapp:hover { filter: brightness(1.06); }
+
+    .btn-danger-ghost { background: transparent; color: var(--danger); padding: 4px 8px; font-size: 0.85rem; }
+    .btn-danger-ghost:hover { background: var(--danger-hover-bg); }
+
+    .list { list-style: none; margin-top: 8px; }
+    .list-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 13px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      margin-bottom: 6px;
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 12px;
+      cursor: pointer;
+    }
+    .checkbox-row input { width: auto; accent-color: var(--secondary-accent); }
+
+    .alert {
+      padding: 12px 14px;
+      border-radius: 11px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: none;
+    }
+    .alert-error { background: var(--err-bg); color: var(--err-text); border: 1.5px solid var(--err-border); }
+    .alert-warn { background: var(--warn-bg); color: var(--warn-text); border: 1.5px solid var(--warn-border); }
+
+    .admin-box {
+      background: var(--admin-bg);
+      border: 1.5px solid var(--admin-border);
+      border-radius: 13px;
+      padding: 14px;
+      margin: 16px 0;
+      font-size: 0.89rem;
+    }
+    .admin-box-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.98rem;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text);
+    }
+    .admin-box p { color: var(--muted); margin-bottom: 10px; font-weight: 600; }
+    .admin-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .admin-actions button { padding: 8px 12px; font-size: 0.85rem; }
+
+    .result-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 13px;
+      margin-bottom: 10px;
+      background: var(--surface);
+    }
+    .result-card.sent { border-color: var(--sent-border); background: var(--sent-bg); }
+    .result-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .result-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.02rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .result-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+    .result-actions button { padding: 7px 11px; font-size: 0.84rem; }
+
+    .admin-spoiler-row {
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 7px 11px;
+      border-radius: 8px;
+      background: var(--note-bg);
+      color: var(--note-text);
+      border: 1px solid var(--note-border);
+    }
+
+    .reveal-box {
+      position: relative;
+      text-align: center;
+      padding: 32px 20px;
+      background: var(--surface);
+      border: 2px dashed var(--ice-accent);
+      border-radius: var(--radius);
+      margin: 18px 0;
+    }
+    .reveal-target {
+      font-family: var(--font-display);
+      font-size: 2.25rem;
+      font-weight: 700;
+      background: linear-gradient(120deg, #dc2626, #38bdf8, #16a34a);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin: 14px 0;
+      animation: popIn 0.42s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+    }
+    .note-box {
+      background: var(--note-bg);
+      color: var(--note-text);
+      border: 1.5px solid var(--note-border);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-top: 16px;
+      white-space: pre-wrap;
+    }
+
+    .confetti-piece {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      font-size: 1.2rem;
+      animation: confettiFall 1.8s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translate(0, 0) scale(0.5) rotate(0deg); opacity: 1; }
+      100% { transform: translate(var(--tx), var(--ty)) scale(1.15) rotate(var(--rot)); opacity: 0; }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.8); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    .hidden { display: none !important; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .snowflake, .bulb, .confetti-piece { animation: none !important; }
+      #snow-layer { display: none; }
+    }
+
+    @media (max-width: 500px) {
+      .container { padding: 48px 16px 24px; }
+      .row { flex-direction: column; }
+      .result-top { flex-direction: column; align-items: stretch; }
+      .result-actions { justify-content: stretch; }
+      .result-actions button { flex: 1; }
+      .admin-actions { flex-direction: column; }
+      .admin-actions button { width: 100%; }
+      .geek-banner-card { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="snow-layer" aria-hidden="true"></div>
+
+  <main class="container">
+    <div class="lights-bar" aria-hidden="true">
+      <span class="bulb red"></span>
+      <span class="bulb gold"></span>
+      <span class="bulb green"></span>
+      <span class="bulb cyan"></span>
+      <span class="bulb pink"></span>
+      <span class="bulb red"></span>
+      <span class="bulb gold"></span>
+      <span class="bulb green"></span>
+      <span class="bulb cyan"></span>
+      <span class="bulb pink"></span>
+      <span class="bulb red"></span>
+      <span class="bulb gold"></span>
+    </div>
+
+    <button type="button" id="theme-toggle" class="theme-toggle" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema claro u oscuro">🌙</button>
+
+    <div class="media-showcase">
+      <div id="family-photo-wrap" class="family-photo-wrap">
+        <svg class="holly-corner holly-tl" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M18 18 C10 6, 2 10, 5 18 C2 22, 10 26, 18 18 Z" fill="#16a34a"/>
+          <path d="M18 18 C24 6, 36 8, 32 17 C36 22, 26 26, 18 18 Z" fill="#15803d"/>
+          <circle cx="18" cy="18" r="3.5" fill="#ef4444"/>
+          <circle cx="14" cy="21" r="2.8" fill="#f59e0b"/>
+          <circle cx="22" cy="21" r="2.8" fill="#dc2626"/>
+        </svg>
+
+        <div class="family-photo-inner" id="photo-box">
+          <img id="family-photo" src="./P1090097.jpg" alt="Cartel navideño de Amigo Invisible">
+          <div id="photo-fallback" class="photo-fallback-msg hidden">
+            Sube el archivo <code>P1090097.jpg</code> a la raíz del repositorio junto a <code>index.html</code> para ver aquí el cartel.
+          </div>
+          <div id="photo-badge" class="photo-caption-badge">✨ ¡Que la Fuerza te acompañe! ✨</div>
+        </div>
+
+        <svg class="holly-corner holly-br" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M18 18 C10 6, 2 10, 5 18 C2 22, 10 26, 18 18 Z" fill="#16a34a"/>
+          <path d="M18 18 C24 6, 36 8, 32 17 C36 22, 26 26, 18 18 Z" fill="#15803d"/>
+          <circle cx="18" cy="18" r="3.5" fill="#ef4444"/>
+          <circle cx="14" cy="21" r="2.8" fill="#f59e0b"/>
+          <circle cx="22" cy="21" r="2.8" fill="#dc2626"/>
+        </svg>
+      </div>
+
+      <div class="geek-strip">
+        <div class="geek-strip-header">
+          <span>🛸 Postales Navideñas EGB &amp; Star Wars</span>
+          <div class="geek-tabs" role="tablist" aria-label="Postales navideñas ochenteras y de Star Wars">
+            <button type="button" class="geek-tab active" data-geek="saber">⚔️ Sable Jedi</button>
+            <button type="button" class="geek-tab" data-geek="micro80">🕹️ Micro 80s</button>
+            <button type="button" class="geek-tab" data-geek="egbgame">🎲 Juego EGB</button>
+          </div>
+        </div>
+
+        <div class="geek-banner-card">
+          <svg id="geek-art-saber" class="geek-art-svg" viewBox="0 0 130 88" aria-hidden="true">
+            <rect width="130" height="88" fill="#060c16"/>
+            <circle cx="22" cy="18" r="1.5" fill="#e0f2fe"/>
+            <circle cx="106" cy="20" r="1.8" fill="#fbbf24"/>
+            <circle cx="95" cy="70" r="1.5" fill="#4ade80"/>
+            <circle cx="34" cy="68" r="1.4" fill="#f472b6"/>
+            <polygon points="104,16 106,21 111,21 107,24 109,29 104,26 99,29 101,24 97,21 102,21" fill="#fbbf24"/>
+            <line x1="48" y1="62" x2="100" y2="24" stroke="#38bdf8" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+            <line x1="48" y1="62" x2="100" y2="24" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round"/>
+            <line x1="22" y1="80" x2="50" y2="60" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+            <line x1="28" y1="76" x2="32" y2="73" stroke="#ef4444" stroke-width="8"/>
+            <line x1="36" y1="70" x2="40" y2="67" stroke="#1e293b" stroke-width="8"/>
+          </svg>
+
+          <svg id="geek-art-micro80" class="geek-art-svg hidden" viewBox="0 0 130 88" aria-hidden="true">
+            <rect width="130" height="88" fill="#0d111a"/>
+            <rect x="22" y="12" width="86" height="52" rx="7" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+            <rect x="29" y="18" width="72" height="39" rx="4" fill="#052e16"/>
+            <polygon points="65,23 54,35 76,35" fill="#22c55e"/>
+            <polygon points="65,31 50,45 80,45" fill="#4ade80"/>
+            <rect x="62" y="45" width="6" height="6" fill="#f59e0b"/>
+            <circle cx="65" cy="21" r="2.5" fill="#fbbf24"/>
+            <rect x="18" y="67" width="94" height="12" rx="3" fill="#94a3b8"/>
+            <line x1="24" y1="71" x2="106" y2="71" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="3 2"/>
+            <line x1="24" y1="75" x2="106" y2="75" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="3 2"/>
+          </svg>
+
+          <svg id="geek-art-egbgame" class="geek-art-svg hidden" viewBox="0 0 130 88" aria-hidden="true">
+            <rect width="130" height="88" fill="#141022"/>
+            <rect x="18" y="56" width="18" height="16" rx="3" fill="#ef4444"/>
+            <rect x="38" y="42" width="18" height="16" rx="3" fill="#fbbf24"/>
+            <rect x="58" y="28" width="18" height="16" rx="3" fill="#22c55e"/>
+            <rect x="78" y="16" width="18" height="16" rx="3" fill="#38bdf8"/>
+            <rect x="82" y="46" width="26" height="26" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+            <circle cx="89" cy="53" r="2.2" fill="#1e293b"/>
+            <circle cx="101" cy="53" r="2.2" fill="#1e293b"/>
+            <circle cx="95" cy="59" r="2.2" fill="#dc2626"/>
+            <circle cx="89" cy="65" r="2.2" fill="#1e293b"/>
+            <circle cx="101" cy="65" r="2.2" fill="#1e293b"/>
+          </svg>
+
+          <div id="geek-banner-text" class="geek-banner-text">
+            <strong>¡Que la Fuerza y el turrón te acompañen!</strong>
+            <span>Sorteo galáctico sin lado oscuro: nadie se regala a sí mismo y todo queda cifrado.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="organizer-view">
+      <div class="center">
+        <span class="badge">🎄 EGB · 80s · Star Wars · AES-GCM</span>
+        <h1 id="org-main-title">Amigo Invisible</h1>
+        <p class="subtitle" id="org-main-subtitle">Sortea sin líos, con exclusiones y enlaces secretos cifrados en tu navegador.</p>
+      </div>
+
+      <div id="local-warning" class="alert alert-warn">
+        Estás abriendo este archivo en local (<code>file://</code>). Para compartir los enlaces, súbelo junto a <code>P1090097.jpg</code> a GitHub Pages.
+      </div>
+
+      <div id="error-box" class="alert alert-error"></div>
+
+      <div id="saved-draw-banner" class="admin-box hidden">
+        <div class="admin-box-title">📂 ¡Partida guardada en este navegador!</div>
+        <p>Puedes abrir el panel de administrador para reenviar enlaces perdidos o consultar los resultados.</p>
+        <div class="admin-actions">
+          <button type="button" id="open-saved-draw-btn" class="btn-primary">Abrir panel de administrador</button>
+          <button type="button" id="delete-saved-draw-btn" class="btn-secondary">Borrar respaldo local</button>
+        </div>
+      </div>
+
+      <div id="setup-panel">
+        <h2>🔔 1. Datos de la misión navideña (opcional)</h2>
+        <div class="field">
+          <label for="event-title">Nombre del grupo o campaña</label>
+          <input type="text" id="event-title" placeholder="Ej: Quedada EGB / Navidad en familia" maxlength="60">
+        </div>
+        <div class="field">
+          <label for="event-note">Presupuesto, reglas o guiño ochentero</label>
+          <textarea id="event-note" rows="2" placeholder="Ej: Tope 20-25€. Cómics, retro, juegos de mesa, Star Wars o algo hecho con cariño." maxlength="250"></textarea>
+        </div>
+
+        <h2>🎁 2. Jugadores / Participantes</h2>
+        <div class="row">
+          <input type="text" id="participant-input" placeholder="Nombre o apodo del participante" maxlength="40">
+          <button type="button" id="add-participant-btn" class="btn-primary">Añadir</button>
+        </div>
+        <ul id="participants-list" class="list"></ul>
+
+        <h2>❄️ 3. Exclusiones (opcional)</h2>
+        <div class="row">
+          <select id="excl-from"><option value="">Quién regala...</option></select>
+          <select id="excl-to"><option value="">No puede regalar a...</option></select>
+          <button type="button" id="add-excl-btn" class="btn-secondary">Añadir</button>
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" id="excl-mutual" checked>
+          Exclusión mutua (ninguno puede regalar al otro, ideal para parejas)
+        </label>
+        <ul id="exclusions-list" class="list"></ul>
+
+        <button type="button" id="draw-btn" class="btn-primary btn-full">
+          🎲 ¡Lanzar Sorteo y Generar Enlaces!
+        </button>
+      </div>
+
+      <div id="results-panel" class="hidden">
+        <h2>✉️ Enlaces cifrados listos para repartir</h2>
+        <p class="subtitle" style="margin-bottom: 14px; text-align: left;">
+          Envía a cada persona <strong>solo su enlace</strong>. Si alguien borra el suyo, puedes reenviárselo desde aquí sin ver su resultado, o pulsar <strong>👁️</strong> para consultarlo.
+        </p>
+
+        <div class="admin-box">
+          <div class="admin-box-title">🔑 Enlace Maestro de Administrador (guárdalo solo para ti)</div>
+          <p>Envíatelo a tu propio WhatsApp o guárdalo en favoritos. Te permitirá volver a esta pantalla desde cualquier dispositivo si alguien pierde su enlace.</p>
+          <div class="admin-actions">
+            <button type="button" id="copy-admin-link-btn" class="btn-secondary">Copiar enlace de Admin</button>
+            <button type="button" id="wa-admin-link-btn" class="btn-whatsapp">Guardar en mi WhatsApp</button>
+          </div>
+        </div>
+
+        <div id="results-list"></div>
+
+        <button type="button" id="toggle-all-results-btn" class="btn-secondary btn-full">
+          👁️ Ver todos los resultados (Solo Administrador)
+        </button>
+
+        <button type="button" id="reset-btn" class="btn-secondary btn-full">
+          ↺ Crear un nuevo sorteo
+        </button>
+      </div>
+
+      <div class="festive-divider" aria-hidden="true">❄ ★ 🎄 ⚔️ 🕹️ 🎲 ★ ❄</div>
+    </section>
+
+    <section id="reveal-view" class="hidden">
+      <div class="center">
+        <span class="badge">🎁 Sobre Secreto Navideño</span>
+        <h1 id="reveal-event-title">Amigo Invisible</h1>
+        <p class="subtitle" id="reveal-greeting"></p>
+      </div>
+
+      <div id="reveal-error" class="alert alert-error"></div>
+
+      <div id="reveal-content" class="reveal-box">
+        <div id="reveal-locked">
+          <p style="margin-bottom: 18px; color: var(--muted); font-weight: 600;">
+            Asegúrate de que nadie esté mirando tu pantalla antes de abrir el sobre navideño.
+          </p>
+          <button type="button" id="open-envelope-btn" class="btn-primary">
+            ✨ ¡Descubrir mi Amigo Invisible!
+          </button>
+        </div>
+
+        <div id="reveal-unlocked" class="hidden">
+          <p style="color: var(--muted); font-size: 0.96rem; font-weight: 700;">🎅 Tu misión de Amigo Invisible es regalar a:</p>
+          <div id="reveal-target" class="reveal-target"></div>
+          <div id="reveal-note" class="note-box hidden"></div>
+        </div>
+      </div>
+
+      <div class="festive-divider" aria-hidden="true">❄ ★ 🎄 🎁 ⭐ ★ ❄</div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const STORAGE_KEY = 'amigo_invisible_admin_backup_v1';
+
+      // =========================================================
+      // 0. FOTO FAMILIAR, POSTALES EGB & STAR WARS, TEMA, NIEVE Y CONFETI
+      // =========================================================
+      try {
+        const photoEl = document.getElementById('family-photo');
+        const photoFallback = document.getElementById('photo-fallback');
+        const photoBadge = document.getElementById('photo-badge');
+        const candidates = ['./P1090097.jpeg', './P1090097.JPG', './p1090097.jpg', './p1090097.jpeg'];
+        let attempt = 0;
+
+        photoEl.addEventListener('load', () => {
+          photoEl.classList.remove('hidden');
+          photoFallback.classList.add('hidden');
+          photoBadge.classList.remove('hidden');
+        });
+
+        photoEl.addEventListener('error', () => {
+          if (attempt < candidates.length) {
+            photoEl.src = candidates[attempt++];
+          } else {
+            photoEl.classList.add('hidden');
+            photoBadge.classList.add('hidden');
+            photoFallback.classList.remove('hidden');
+          }
+        });
+      } catch {}
+
+      try {
+        const geekTabs = document.querySelectorAll('.geek-tab');
+        const artMap = {
+          saber: document.getElementById('geek-art-saber'),
+          micro80: document.getElementById('geek-art-micro80'),
+          egbgame: document.getElementById('geek-art-egbgame')
+        };
+        const infoMap = {
+          saber: {
+            title: '¡Que la Fuerza y el turrón te acompañen!',
+            desc: 'Sorteo galáctico sin lado oscuro: nadie se regala a sí mismo y todo queda cifrado.'
+          },
+          micro80: {
+            title: 'LOAD "NAVIDAD.TAP" ,8,1 — ¡READY!',
+            desc: 'Pura nostalgia de los 80: cinta de casete, píxeles verdes y villancicos de chip.'
+          },
+          egbgame: {
+            title: '¡Te toca tirar dado en la casilla navideña!',
+            desc: 'Espíritu de juego de mesa y patio de EGB: sin trampas y con sorpresa final.'
+          }
+        };
+        const bannerText = document.getElementById('geek-banner-text');
+
+        geekTabs.forEach(tab => {
+          tab.addEventListener('click', () => {
+            const key = tab.getAttribute('data-geek');
+            geekTabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+
+            Object.keys(artMap).forEach(k => {
+              artMap[k].classList.toggle('hidden', k !== key);
+            });
+
+            if (infoMap[key]) {
+              bannerText.textContent = '';
+              const strong = document.createElement('strong');
+              strong.textContent = infoMap[key].title;
+              const span = document.createElement('span');
+              span.textContent = infoMap[key].desc;
+              bannerText.append(strong, span);
+            }
+          });
+        });
+      } catch {}
+
+      try {
+        const themeBtn = document.getElementById('theme-toggle');
+        const systemDarkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+
+        const isCurrentlyDark = () => {
+          const manual = document.documentElement.getAttribute('data-theme');
+          return manual ? manual === 'dark' : systemDarkQuery.matches;
+        };
+
+        const syncThemeIcon = () => {
+          themeBtn.textContent = isCurrentlyDark() ? '☀️' : '🌙';
+        };
+
+        themeBtn.addEventListener('click', () => {
+          document.documentElement.setAttribute('data-theme', isCurrentlyDark() ? 'light' : 'dark');
+          syncThemeIcon();
+        });
+
+        if (systemDarkQuery.addEventListener) {
+          systemDarkQuery.addEventListener('change', syncThemeIcon);
+        }
+        syncThemeIcon();
+      } catch {}
+
+      try {
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          const snowLayer = document.getElementById('snow-layer');
+          const symbols = ['❄', '❅', '❆', '✦', '•'];
+          for (let i = 0; i < 30; i++) {
+            const flake = document.createElement('span');
+            flake.className = 'snowflake';
+            flake.textContent = symbols[i % symbols.length];
+            flake.style.left = `${(Math.random() * 100).toFixed(1)}%`;
+            flake.style.fontSize = `${(0.68 + Math.random() * 0.92).toFixed(2)}rem`;
+            flake.style.animationDuration = `${(8 + Math.random() * 11).toFixed(1)}s`;
+            flake.style.animationDelay = `${(-Math.random() * 15).toFixed(1)}s`;
+            flake.style.setProperty('--drift', `${((Math.random() - 0.5) * 85).toFixed(0)}px`);
+            snowLayer.appendChild(flake);
+          }
+        }
+      } catch {}
+
+      function launchChristmasConfetti(originEl) {
+        try {
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+          const rect = originEl.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const icons = ['✨', '🎄', '🎁', '⭐', '⚔️', '🕹️', '🎲'];
+
+          for (let i = 0; i < 28; i++) {
+            const piece = document.createElement('span');
+            piece.className = 'confetti-piece';
+            piece.textContent = icons[i % icons.length];
+            piece.style.left = `${cx}px`;
+            piece.style.top = `${cy}px`;
+
+            const angle = (Math.PI * 2 * i) / 28 + (Math.random() - 0.5) * 0.3;
+            const dist = 75 + Math.random() * 145;
+            piece.style.setProperty('--tx', `${(Math.cos(angle) * dist).toFixed(0)}px`);
+            piece.style.setProperty('--ty', `${(Math.sin(angle) * dist - 30).toFixed(0)}px`);
+            piece.style.setProperty('--rot', `${((Math.random() - 0.5) * 360).toFixed(0)}deg`);
+
+            document.body.appendChild(piece);
+            setTimeout(() => piece.remove(), 1900);
+          }
+        } catch {}
+      }
+
+      // =========================================================
+      // 1. CRIPTOGRAFÍA (AES-GCM + FALLBACK LOCAL)
+      // =========================================================
+      const encoder = new TextEncoder();
+      const decoder = new TextDecoder();
+
+      function toBase64Url(bytes) {
+        let binary = '';
+        for (let i = 0; i < bytes.length; i++) binary += String.fromCharCode(bytes[i]);
+        return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+
+      function fromBase64Url(str) {
+        let base64 = str.replace(/-/g, '+').replace(/_/g, '/');
+        while (base64.length % 4) base64 += '=';
+        const binary = atob(base64);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        return bytes;
+      }
+
+      async function encryptPayload(obj) {
+        const plainBytes = encoder.encode(JSON.stringify(obj));
+
+        if (window.crypto && window.crypto.subtle) {
+          const rawKey = crypto.getRandomValues(new Uint8Array(16));
+          const iv = crypto.getRandomValues(new Uint8Array(12));
+          const cryptoKey = await crypto.subtle.importKey('raw', rawKey, 'AES-GCM', false, ['encrypt']);
+          const cipherBuf = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, cryptoKey, plainBytes);
+          const cipherBytes = new Uint8Array(cipherBuf);
+
+          const combined = new Uint8Array(16 + 12 + cipherBytes.length);
+          combined.set(rawKey, 0);
+          combined.set(iv, 16);
+          combined.set(cipherBytes, 28);
+          return '1.' + toBase64Url(combined);
+        }
+
+        const key = crypto.getRandomValues(new Uint8Array(plainBytes.length));
+        const combined = new Uint8Array(plainBytes.length * 2);
+        combined.set(key, 0);
+        for (let i = 0; i < plainBytes.length; i++) {
+          combined[plainBytes.length + i] = plainBytes[i] ^ key[i];
+        }
+        return '0.' + toBase64Url(combined);
+      }
+
+      async function decryptPayload(token) {
+        const dotIdx = token.indexOf('.');
+        if (dotIdx === -1) throw new Error('Formato de enlace inválido.');
+        const version = token.slice(0, dotIdx);
+        const data = fromBase64Url(token.slice(dotIdx + 1));
+
+        if (version === '1') {
+          if (!window.crypto || !window.crypto.subtle) {
+            throw new Error('Este enlace requiere abrirse en una conexión segura (HTTPS).');
+          }
+          if (data.length < 29) throw new Error('Enlace corrupto o incompleto.');
+          const rawKey = data.slice(0, 16);
+          const iv = data.slice(16, 28);
+          const cipherBytes = data.slice(28);
+          const cryptoKey = await crypto.subtle.importKey('raw', rawKey, 'AES-GCM', false, ['decrypt']);
+          const plainBuf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, cryptoKey, cipherBytes);
+          return JSON.parse(decoder.decode(plainBuf));
+        }
+
+        if (version === '0') {
+          if (data.length % 2 !== 0 || data.length === 0) throw new Error('Enlace corrupto.');
+          const half = data.length / 2;
+          const plainBytes = new Uint8Array(half);
+          for (let i = 0; i < half; i++) {
+            plainBytes[i] = data[i] ^ data[half + i];
+          }
+          return JSON.parse(decoder.decode(plainBytes));
+        }
+
+        throw new Error('Versión de enlace no soportada.');
+      }
+
+      // =========================================================
+      // 2. ALGORITMO DE SORTEO CON EXCLUSIONES
+      // =========================================================
+      function secureRandomInt(max) {
+        const array = new Uint32Array(1);
+        const limit = Math.floor(0x100000000 / max) * max;
+        let rand;
+        do {
+          crypto.getRandomValues(array);
+          rand = array[0];
+        } while (rand >= limit);
+        return rand % max;
+      }
+
+      function shuffle(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = secureRandomInt(i + 1);
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      function solveSecretSanta(participants, exclusions) {
+        const n = participants.length;
+        const excludedSet = new Set(exclusions.map(e => `${e.from}|${e.to}`));
+
+        const options = participants.map((giver, i) => {
+          const valid = [];
+          for (let j = 0; j < n; j++) {
+            if (i !== j && !excludedSet.has(`${giver}|${participants[j]}`)) {
+              valid.push(j);
+            }
+          }
+          return { index: i, valid: shuffle(valid) };
+        });
+
+        if (options.some(o => o.valid.length === 0)) return null;
+        options.sort((a, b) => a.valid.length - b.valid.length);
+
+        const assignment = new Array(n).fill(-1);
+        const used = new Array(n).fill(false);
+        let steps = 0;
+        const MAX_STEPS = 100000;
+
+        function backtrack(pos) {
+          if (pos === n) return true;
+          if (++steps > MAX_STEPS) return false;
+
+          const { index: giverIdx, valid } = options[pos];
+          for (let k = 0; k < valid.length; k++) {
+            const receiverIdx = valid[k];
+            if (!used[receiverIdx]) {
+              used[receiverIdx] = true;
+              assignment[giverIdx] = receiverIdx;
+              if (backtrack(pos + 1)) return true;
+              used[receiverIdx] = false;
+              assignment[giverIdx] = -1;
+            }
+          }
+          return false;
+        }
+
+        if (!backtrack(0)) return null;
+
+        return participants.map((giver, i) => ({
+          giver,
+          receiver: participants[assignment[i]]
+        }));
+      }
+
+      // =========================================================
+      // 3. ESTADO Y DOM
+      // =========================================================
+      const state = {
+        participants: [],
+        exclusions: [],
+        currentAdminUrl: '',
+        currentTitle: '',
+        allRevealed: false,
+        spoilerRows: []
+      };
+
+      const el = {
+        organizerView: document.getElementById('organizer-view'),
+        orgMainTitle: document.getElementById('org-main-title'),
+        orgMainSubtitle: document.getElementById('org-main-subtitle'),
+        revealView: document.getElementById('reveal-view'),
+        localWarning: document.getElementById('local-warning'),
+        errorBox: document.getElementById('error-box'),
+        savedDrawBanner: document.getElementById('saved-draw-banner'),
+        openSavedDrawBtn: document.getElementById('open-saved-draw-btn'),
+        deleteSavedDrawBtn: document.getElementById('delete-saved-draw-btn'),
+        setupPanel: document.getElementById('setup-panel'),
+        resultsPanel: document.getElementById('results-panel'),
+        eventTitle: document.getElementById('event-title'),
+        eventNote: document.getElementById('event-note'),
+        participantInput: document.getElementById('participant-input'),
+        addParticipantBtn: document.getElementById('add-participant-btn'),
+        participantsList: document.getElementById('participants-list'),
+        exclFrom: document.getElementById('excl-from'),
+        exclTo: document.getElementById('excl-to'),
+        exclMutual: document.getElementById('excl-mutual'),
+        addExclBtn: document.getElementById('add-excl-btn'),
+        exclusionsList: document.getElementById('exclusions-list'),
+        drawBtn: document.getElementById('draw-btn'),
+        copyAdminLinkBtn: document.getElementById('copy-admin-link-btn'),
+        waAdminLinkBtn: document.getElementById('wa-admin-link-btn'),
+        resultsList: document.getElementById('results-list'),
+        toggleAllResultsBtn: document.getElementById('toggle-all-results-btn'),
+        resetBtn: document.getElementById('reset-btn'),
+
+        revealEventTitle: document.getElementById('reveal-event-title'),
+        revealGreeting: document.getElementById('reveal-greeting'),
+        revealError: document.getElementById('reveal-error'),
+        revealContent: document.getElementById('reveal-content'),
+        revealLocked: document.getElementById('reveal-locked'),
+        revealUnlocked: document.getElementById('reveal-unlocked'),
+        openEnvelopeBtn: document.getElementById('open-envelope-btn'),
+        revealTarget: document.getElementById('reveal-target'),
+        revealNote: document.getElementById('reveal-note')
+      };
+
+      const showError = (msg) => { el.errorBox.textContent = msg; el.errorBox.style.display = 'block'; };
+      const clearError = () => { el.errorBox.style.display = 'none'; };
+
+      function checkSavedBackupBanner() {
+        try {
+          const savedToken = localStorage.getItem(STORAGE_KEY);
+          if (savedToken && !el.setupPanel.classList.contains('hidden')) {
+            el.savedDrawBanner.classList.remove('hidden');
+          } else {
+            el.savedDrawBanner.classList.add('hidden');
+          }
+        } catch {
+          el.savedDrawBanner.classList.add('hidden');
+        }
+      }
+
+      function renderParticipants() {
+        el.participantsList.textContent = '';
+        state.participants.forEach((name, idx) => {
+          const li = document.createElement('li');
+          li.className = 'list-item';
+
+          const span = document.createElement('span');
+          span.textContent = name;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn-danger-ghost';
+          btn.textContent = 'Eliminar';
+          btn.addEventListener('click', () => {
+            state.participants.splice(idx, 1);
+            state.exclusions = state.exclusions.filter(e => e.from !== name && e.to !== name);
+            renderParticipants();
+            renderExclusions();
+          });
+
+          li.append(span, btn);
+          el.participantsList.appendChild(li);
+        });
+
+        [el.exclFrom, el.exclTo].forEach((select, sIdx) => {
+          const prev = select.value;
+          select.textContent = '';
+          const placeholder = document.createElement('option');
+          placeholder.value = '';
+          placeholder.textContent = sIdx === 0 ? 'Quién regala...' : 'No puede regalar a...';
+          select.appendChild(placeholder);
+
+          state.participants.forEach(name => {
+            const opt = document.createElement('option');
+            opt.value = name;
+            opt.textContent = name;
+            select.appendChild(opt);
+          });
+          if (state.participants.includes(prev)) select.value = prev;
+        });
+      }
+
+      function renderExclusions() {
+        el.exclusionsList.textContent = '';
+        state.exclusions.forEach((excl, idx) => {
+          const li = document.createElement('li');
+          li.className = 'list-item';
+
+          const span = document.createElement('span');
+          span.textContent = `${excl.from} 🚫 no regala a ${excl.to}`;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn-danger-ghost';
+          btn.textContent = 'Quitar';
+          btn.addEventListener('click', () => {
+            state.exclusions.splice(idx, 1);
+            renderExclusions();
+          });
+
+          li.append(span, btn);
+          el.exclusionsList.appendChild(li);
+        });
+      }
+
+      function addParticipant() {
+        clearError();
+        const name = el.participantInput.value.trim();
+        if (!name) return;
+        if (state.participants.some(p => p.toLowerCase() === name.toLowerCase())) {
+          showError(`"${name}" ya está en la lista. Usa un apellido o apodo para diferenciar.`);
+          return;
+        }
+        state.participants.push(name);
+        el.participantInput.value = '';
+        el.participantInput.focus();
+        renderParticipants();
+      }
+
+      function addExclusion() {
+        clearError();
+        const from = el.exclFrom.value;
+        const to = el.exclTo.value;
+        if (!from || !to) {
+          showError('Selecciona ambos participantes para añadir una exclusión.');
+          return;
+        }
+        if (from === to) {
+          showError('Nadie puede regalarse a sí mismo (ya está excluido por defecto).');
+          return;
+        }
+
+        const pairs = [{ from, to }];
+        if (el.exclMutual.checked) pairs.push({ from: to, to: from });
+
+        pairs.forEach(pair => {
+          const exists = state.exclusions.some(e => e.from === pair.from && e.to === pair.to);
+          if (!exists) state.exclusions.push(pair);
+        });
+
+        renderExclusions();
+      }
+
+      // =========================================================
+      // 4. PANEL DE RESULTADOS Y RECUPERACIÓN DEL ADMINISTRADOR
+      // =========================================================
+      async function renderResultsPanel(pairs, title, note, adminToken) {
+        const baseUrl = window.location.href.split('#')[0];
+        state.currentAdminUrl = `${baseUrl}#${adminToken}`;
+        state.currentTitle = title;
+        state.allRevealed = false;
+        state.spoilerRows = [];
+
+        el.orgMainTitle.textContent = title ? `Panel Admin: ${title}` : 'Panel de Administrador';
+        el.orgMainSubtitle.textContent = 'Reenvía enlaces perdidos o consulta los emparejamientos del sorteo.';
+        el.toggleAllResultsBtn.textContent = '👁️ Ver todos los resultados (Solo Administrador)';
+
+        el.resultsList.textContent = '';
+
+        for (const pair of pairs) {
+          const token = await encryptPayload({ g: pair.giver, r: pair.receiver, t: title, n: note });
+          const secretUrl = `${baseUrl}#${token}`;
+
+          const card = document.createElement('div');
+          card.className = 'result-card';
+
+          const topRow = document.createElement('div');
+          topRow.className = 'result-top';
+
+          const nameDiv = document.createElement('div');
+          nameDiv.className = 'result-name';
+          const statusIcon = document.createElement('span');
+          statusIcon.textContent = '✉️';
+          const nameText = document.createElement('span');
+          nameText.textContent = pair.giver;
+          nameDiv.append(statusIcon, nameText);
+
+          const actionsDiv = document.createElement('div');
+          actionsDiv.className = 'result-actions';
+
+          const markAsSent = () => {
+            card.classList.add('sent');
+            statusIcon.textContent = '✅';
+          };
+
+          const copyBtn = document.createElement('button');
+          copyBtn.type = 'button';
+          copyBtn.className = 'btn-secondary';
+          copyBtn.textContent = 'Copiar enlace';
+          copyBtn.addEventListener('click', async () => {
+            try {
+              await navigator.clipboard.writeText(secretUrl);
+              copyBtn.textContent = '¡Copiado!';
+              markAsSent();
+              setTimeout(() => { copyBtn.textContent = 'Copiar enlace'; }, 2000);
+            } catch {
+              window.prompt(`Copia el enlace secreto para ${pair.giver}:`, secretUrl);
+              markAsSent();
+            }
+          });
+
+          const waBtn = document.createElement('button');
+          waBtn.type = 'button';
+          waBtn.className = 'btn-whatsapp';
+          waBtn.textContent = 'WhatsApp';
+          waBtn.addEventListener('click', () => {
+            const header = title ? ` (${title})` : '';
+            const msg = `¡Hola ${pair.giver}! 🎄⚔️ Aquí tienes tu enlace privado para descubrir tu Amigo Invisible${header}:\n${secretUrl}`;
+            window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+            markAsSent();
+          });
+
+          const spoilerRow = document.createElement('div');
+          spoilerRow.className = 'admin-spoiler-row hidden';
+          spoilerRow.textContent = `🎁 ${pair.giver} regala a → ${pair.receiver}`;
+          state.spoilerRows.push(spoilerRow);
+
+          const peekBtn = document.createElement('button');
+          peekBtn.type = 'button';
+          peekBtn.className = 'btn-secondary';
+          peekBtn.title = `Ver a quién le toca regalar a ${pair.giver}`;
+          peekBtn.textContent = '👁️';
+          peekBtn.addEventListener('click', () => {
+            spoilerRow.classList.toggle('hidden');
+          });
+
+          actionsDiv.append(copyBtn, waBtn, peekBtn);
+          topRow.append(nameDiv, actionsDiv);
+          card.append(topRow, spoilerRow);
+          el.resultsList.appendChild(card);
+        }
+
+        el.savedDrawBanner.classList.add('hidden');
+        el.setupPanel.classList.add('hidden');
+        el.resultsPanel.classList.remove('hidden');
+      }
+
+      async function runDraw() {
+        clearError();
+        if (state.participants.length < 3) {
+          showError('Necesitas al menos 3 participantes para hacer un sorteo.');
+          return;
+        }
+
+        const pairs = solveSecretSanta(state.participants, state.exclusions);
+        if (!pairs) {
+          showError('No existe ninguna combinación posible con las exclusiones actuales. Elimina alguna restricción e inténtalo de nuevo.');
+          return;
+        }
+
+        const title = el.eventTitle.value.trim();
+        const note = el.eventNote.value.trim();
+
+        const adminToken = await encryptPayload({
+          a: 1,
+          t: title,
+          n: note,
+          p: pairs.map(item => [item.giver, item.receiver])
+        });
+
+        try {
+          localStorage.setItem(STORAGE_KEY, adminToken);
+        } catch {}
+
+        await renderResultsPanel(pairs, title, note, adminToken);
+      }
+
+      // =========================================================
+      // 5. ROUTER (ORGANIZADOR VS ADMIN VS PARTICIPANTE)
+      // =========================================================
+      async function handleRoute() {
+        const hash = window.location.hash.slice(1).trim();
+
+        if (!hash) {
+          el.revealView.classList.add('hidden');
+          el.organizerView.classList.remove('hidden');
+          el.resultsPanel.classList.add('hidden');
+          el.setupPanel.classList.remove('hidden');
+          el.orgMainTitle.textContent = 'Amigo Invisible';
+          el.orgMainSubtitle.textContent = 'Sortea sin líos, con exclusiones y enlaces secretos cifrados en tu navegador.';
+          if (window.location.protocol === 'file:') {
+            el.localWarning.style.display = 'block';
+          }
+          checkSavedBackupBanner();
+          return;
+        }
+
+        try {
+          const data = await decryptPayload(hash);
+
+          if (data && data.a === 1 && Array.isArray(data.p)) {
+            el.revealView.classList.add('hidden');
+            el.organizerView.classList.remove('hidden');
+            const pairs = data.p.map(item => ({ giver: item[0], receiver: item[1] }));
+            await renderResultsPanel(pairs, data.t || '', data.n || '', hash);
+            return;
+          }
+
+          if (!data || !data.g || !data.r) throw new Error('Datos incompletos.');
+
+          el.organizerView.classList.add('hidden');
+          el.revealView.classList.remove('hidden');
+          el.revealError.style.display = 'none';
+          el.revealContent.classList.remove('hidden');
+          el.revealLocked.classList.remove('hidden');
+          el.revealUnlocked.classList.add('hidden');
+
+          el.revealEventTitle.textContent = data.t || 'Amigo Invisible';
+          el.revealGreeting.textContent = `¡Hola, ${data.g}! Este sobre es solo para ti.`;
+          el.revealTarget.textContent = data.r;
+
+          if (data.n) {
+            el.revealNote.textContent = data.n;
+            el.revealNote.classList.remove('hidden');
+          } else {
+            el.revealNote.classList.add('hidden');
+          }
+        } catch (err) {
+          el.organizerView.classList.add('hidden');
+          el.revealView.classList.remove('hidden');
+          el.revealContent.classList.add('hidden');
+          el.revealError.textContent = `No se pudo abrir el enlace: ${err.message}`;
+          el.revealError.style.display = 'block';
+        }
+      }
+
+      // =========================================================
+      // 6. EVENTOS
+      // =========================================================
+      el.addParticipantBtn.addEventListener('click', addParticipant);
+      el.participantInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          addParticipant();
+        }
+      });
+
+      el.addExclBtn.addEventListener('click', addExclusion);
+      el.drawBtn.addEventListener('click', runDraw);
+
+      el.copyAdminLinkBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(state.currentAdminUrl);
+          el.copyAdminLinkBtn.textContent = '¡Enlace Admin copiado!';
+          setTimeout(() => { el.copyAdminLinkBtn.textContent = 'Copiar enlace de Admin'; }, 2000);
+        } catch {
+          window.prompt('Guarda tu enlace maestro de administrador:', state.currentAdminUrl);
+        }
+      });
+
+      el.waAdminLinkBtn.addEventListener('click', () => {
+        const header = state.currentTitle ? ` (${state.currentTitle})` : '';
+        const msg = `🔑 Enlace Maestro de Administrador — Amigo Invisible${header}\n(Solo para mí, sirve para reenviar enlaces perdidos o ver resultados):\n${state.currentAdminUrl}`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+      });
+
+      el.toggleAllResultsBtn.addEventListener('click', () => {
+        if (!state.allRevealed) {
+          const ok = window.confirm('¿Seguro que quieres ver todos los emparejamientos? Si también participas en el sorteo, verás quién te regala a ti.');
+          if (!ok) return;
+          state.allRevealed = true;
+          state.spoilerRows.forEach(row => row.classList.remove('hidden'));
+          el.toggleAllResultsBtn.textContent = '🙈 Ocultar todos los resultados';
+        } else {
+          state.allRevealed = false;
+          state.spoilerRows.forEach(row => row.classList.add('hidden'));
+          el.toggleAllResultsBtn.textContent = '👁️ Ver todos los resultados (Solo Administrador)';
+        }
+      });
+
+      el.openSavedDrawBtn.addEventListener('click', () => {
+        try {
+          const savedToken = localStorage.getItem(STORAGE_KEY);
+          if (savedToken) {
+            window.location.hash = savedToken;
+          }
+        } catch {}
+      });
+
+      el.deleteSavedDrawBtn.addEventListener('click', () => {
+        try {
+          localStorage.removeItem(STORAGE_KEY);
+        } catch {}
+        checkSavedBackupBanner();
+      });
+
+      el.resetBtn.addEventListener('click', () => {
+        if (window.location.hash) {
+          history.pushState(null, '', window.location.pathname + window.location.search);
+        }
+        el.resultsPanel.classList.add('hidden');
+        el.setupPanel.classList.remove('hidden');
+        el.orgMainTitle.textContent = 'Amigo Invisible';
+        el.orgMainSubtitle.textContent = 'Sortea sin líos, con exclusiones y enlaces secretos cifrados en tu navegador.';
+        el.resultsList.textContent = '';
+        checkSavedBackupBanner();
+      });
+
+      el.openEnvelopeBtn.addEventListener('click', () => {
+        launchChristmasConfetti(el.openEnvelopeBtn);
+        el.revealLocked.classList.add('hidden');
+        el.revealUnlocked.classList.remove('hidden');
+      });
+
+      window.addEventListener('hashchange', handleRoute);
+      handleRoute();
+    })();
+  </script>
+  <div class="candy-strip" aria-hidden="true"></div>
+</body>
+</html>
